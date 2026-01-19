@@ -1,0 +1,58 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#f3f6ff,#ffffff);
+  padding: 40px 20px;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.input-group-text {
+  background: #f8f9fa;
+  font-size: 18px;
+  width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg,#4f46e5,#06b6d4);
+  border: none;
+}
+
+.btn-primary:hover {
+  opacity: 0.95;
+}
+
+.invalid-feedback {
+  font-size: 0.875rem;
+}
+
+.table thead {
+  background: #f8f9fa;
+}
+
+.small.text-muted {
+  display: block;
+  margin-top: 6px;
+}
+
+/* small responsive tweaks */
+@media (max-width: 576px) {
+  .input-group-text {
+    font-size: 16px;
+    width: 38px;
+  }
+}
